@@ -113,13 +113,13 @@ public class Paquete {
         return "Paquete{" +
                 "id=" + id +
                 ", idRemitente=" + idRemitente +
-                ", descripcion='" + descripcion + '\'' +
+                ", Descripción='" + descripcion + '\'' +
                 ", pesoGramos=" + pesoGramos +
                 ", altoCm=" + altoCm +
                 ", anchoCm=" + anchoCm +
                 ", largoCm=" + largoCm +
                 ", estado=" + estado +
-                ", costoEnvio=" + costoEnvio +
+                ", costoEnvío =" + costoEnvio +
                 '}';
     }
 }
