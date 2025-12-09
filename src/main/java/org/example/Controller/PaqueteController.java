@@ -1,7 +1,6 @@
 package org.example.Controller;
 import org.example.Model.Paquete;
 import org.example.Repository.IPaqueteController;
-
 import java.util.ArrayList;
 import java.util.Scanner;
 
@@ -27,7 +26,7 @@ public class PaqueteController implements IPaqueteController {
         nuevoPaquete.setEstado(estadoRemitente);
         paquetes.add(nuevoPaquete);
 
-        System.out.println("Paquete registrado con éxito" + nuevoPaquete.toString());
+        System.out.println("Paquete registrado con éxito" + nuevoPaquete);
 
 
     }

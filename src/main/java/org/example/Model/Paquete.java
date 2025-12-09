@@ -108,18 +108,5 @@ public class Paquete {
         this.costoEnvio = costoEnvio;
     }
 
-    @Override
-    public String toString() {
-        return "Paquete{" +
-                "id=" + id +
-                ", idRemitente=" + idRemitente +
-                ", descripcion='" + descripcion + '\'' +
-                ", pesoGramos=" + pesoGramos +
-                ", altoCm=" + altoCm +
-                ", anchoCm=" + anchoCm +
-                ", largoCm=" + largoCm +
-                ", estado=" + estado +
-                ", costoEnvio=" + costoEnvio +
-                '}';
-    }
+
 }
