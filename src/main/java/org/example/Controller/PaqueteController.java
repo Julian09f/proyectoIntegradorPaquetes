@@ -26,7 +26,7 @@ public class PaqueteController implements IPaqueteController {
         nuevoPaquete.setEstado(estadoRemitente);
         paquetes.add(nuevoPaquete);
 
-        System.out.println("Paquete registrado con éxito" + nuevoPaquete.toString());
+        System.out.println("Paquete registrado con éxito" + nuevoPaquete);
 
 
     }
