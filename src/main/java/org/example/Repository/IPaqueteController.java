@@ -1,9 +1,20 @@
 package org.example.Repository;
 
+
+import org.example.Model.Paquete;
+
+import java.util.List;
+
 public interface IPaqueteController {
 
-    void registrarPaquete(String descripcion , Double pesoGramos, Double altoCm, Double anchoCm, Double largoCm , Double costoEnvio , Boolean estado, Boolean estadoRemitente);
+    Integer guardarPaquete(Paquete paquete);
 
-    void buscarPaquetePorId(Integer idPaquete);
+    Paquete buscarPaquetePorId(Integer id);
+
+    List<Paquete> listarPaquetes();
+
+    Boolean actualizarPaquete(Paquete paquete);
+
+    Boolean eliminarPaquete(Integer id);
 
 }
