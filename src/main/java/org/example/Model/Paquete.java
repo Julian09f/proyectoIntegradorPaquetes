@@ -3,22 +3,19 @@ package org.example.Model;
 public class Paquete {
 
     Integer id;
-    Integer idRemitente;
     String descripcion;
     Double pesoGramos;
     Double altoCm;
     Double anchoCm;
     Double largoCm;
     Boolean estado;
-    Boolean estadoRemitente;
     Double costoEnvio;
 
     public Paquete() {
     }
 
-    public Paquete(Integer id, Integer idRemitente, String descripcion, Double pesoGramos, Double altoCm, Double anchoCm, Double largoCm, Boolean estado, Double costoEnvio) {
+    public Paquete(Integer id, String descripcion, Double pesoGramos, Double altoCm, Double anchoCm, Double largoCm, Boolean estado, Double costoEnvio) {
         this.id = id;
-        this.idRemitente = idRemitente;
         this.descripcion = descripcion;
         this.pesoGramos = pesoGramos;
         this.altoCm = altoCm;
@@ -34,14 +31,6 @@ public class Paquete {
 
     public void setId(Integer id) {
         this.id = id;
-    }
-
-    public Integer getIdRemitente() {
-        return idRemitente;
-    }
-
-    public void setIdRemitente(Integer idRemitente) {
-        this.idRemitente = idRemitente;
     }
 
     public String getDescripcion() {
@@ -92,34 +81,11 @@ public class Paquete {
         this.estado = estado;
     }
 
-    public Boolean getEstadoRemitente() {
-        return estadoRemitente;
-    }
-
-    public void setEstadoRemitente(Boolean estadoRemitente) {
-        this.estadoRemitente = estadoRemitente;
-    }
-
     public Double getCostoEnvio() {
         return costoEnvio;
     }
 
     public void setCostoEnvio(Double costoEnvio) {
         this.costoEnvio = costoEnvio;
-    }
-
-    @Override
-    public String toString() {
-        return "Paquete{" +
-                "id=" + id +
-                ", idRemitente=" + idRemitente +
-                ", descripcion='" + descripcion + '\'' +
-                ", pesoGramos=" + pesoGramos +
-                ", altoCm=" + altoCm +
-                ", anchoCm=" + anchoCm +
-                ", largoCm=" + largoCm +
-                ", estado=" + estado +
-                ", costoEnvio=" + costoEnvio +
-                '}';
     }
 }
