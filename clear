@@ -1,0 +1,32 @@
+[33mcommit 2e35309f9d2eed1fcae69287ae2c92a6d3dfd714[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeautureCrearRuta[m[33m)[m
+Author: Julian Garcia <garicia321@gmail.com>
+Date:   Fri Dec 5 23:17:58 2025 -0500
+
+    FEAT se crea conexion a basa de datos
+
+[33mcommit a0d39c3bd162e82a70a80409dfe4a85ba2991619[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m
+Merge: 3cca9fa b659f18
+Author: Mateo Arcila Patiño <66862256+Arxilo@users.noreply.github.com>
+Date:   Wed Dec 3 19:34:48 2025 -0500
+
+    Merge pull request #3 from Arxilo/FEATUREMateoArcila
+    
+    Feature mateo arcila
+
+[33mcommit b659f187c5e3779021a50816f2920501c5d5e3de[m[33m ([m[1;31morigin/FEATUREMateoArcila[m[33m)[m
+Author: Mateo Arcila <matearcila22@gmail.com>
+Date:   Tue Dec 2 20:45:15 2025 -0500
+
+    Su NEWFEATURE  biendo primeras dos historias de usuario: Registrar Paquete y Consolar Paquete por codigo, Aun no cumple con los criterios de aceptación pero permite realizar las accionesÃ
+
+[33mcommit 1a77c001e9d3beb79523c93d2571dad74135d594[m
+Author: Mateo Arcila <matearcila22@gmail.com>
+Date:   Fri Nov 14 20:24:44 2025 -0500
+
+    Subiendo la clase paquetes
+
+[33mcommit 3cca9fa3df50a180b2d0849f13de9af17cfc8877[m[33m ([m[1;31morigin/Develop[m[33m)[m
+Author: Mateo Arcila <matearcila22@gmail.com>
+Date:   Fri Nov 14 20:05:47 2025 -0500
+
+    Subiendo primera version del proyecto

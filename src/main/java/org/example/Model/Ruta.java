@@ -10,13 +10,13 @@ public class Ruta {
     String fechaEntrega;
     String mensajero;
     String vehiculo;
-    String estado;
+    Boolean estado;
     Integer cantidadPaquetes;
 
     public Ruta() {
     }
 
-    public Ruta(Integer id, String origen, String destino, Double distancia, String fechaSalida, String fechaEntrega, String mensajero, String vehiculo, String estado, Integer cantidadPaquetes) {
+    public Ruta(Integer id, String origen, String destino, Double distancia, String fechaSalida, String fechaEntrega, String mensajero, String vehiculo, Boolean estado, Integer cantidadPaquetes) {
         this.id = id;
         this.origen = origen;
         this.destino = destino;
@@ -109,11 +109,11 @@ public class Ruta {
         this.vehiculo = vehiculo;
     }
 
-    public String getEstado() {
+    public Boolean getEstado() {
         return estado;
     }
 
-    public void setEstado(String estado) {
+    public void setEstado(Boolean estado) {
         this.estado = estado;
     }
 
