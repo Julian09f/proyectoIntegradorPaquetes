@@ -48,8 +48,8 @@
             Server.createWebServer("-webAllowOthers", "-webPort", "8083").start();
 
             //Activando la conexion y creando las tablas
-           // ConexionBD conexion = new ConexionBD();
-           // conexion.crear_tabla_ruta();
+            ConexionBD conexion = new ConexionBD();
+            conexion.crear_tabla_ruta();
 
         while (true){
 

@@ -2,16 +2,16 @@ package org.example.Model;
 
 public class Ruta {
 
-    Integer id;
-    String origen;
-    String destino;
-    Double distancia;
-    String fechaSalida;
-    String fechaEntrega;
-    String mensajero;
-    String vehiculo;
-    Boolean estado;
-    Integer cantidadPaquetes;
+    private Integer id;
+    private String origen;
+    private String destino;
+    private Double distancia;
+    private String fechaSalida;
+    private String fechaEntrega;
+    private String mensajero;
+    private String vehiculo;
+    private Boolean estado;
+    private Integer cantidadPaquetes;
 
     public Ruta() {
     }
