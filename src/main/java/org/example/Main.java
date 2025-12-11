@@ -44,9 +44,6 @@
 */
             // Consola H2 en http://localhost:8083
             Server.createWebServer("-webAllowOthers", "-webPort", "8083").start();
-
-
-
         }
 
     }
